@@ -3,64 +3,222 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Little Market is a small independent studio for film, software, and digital products from New Haven.">
+  <meta name="description" content="Little Market is a small independent studio for film, streaming software, games, and digital products from New Haven.">
   <meta property="og:title" content="Little Market">
-  <meta property="og:description" content="Film, software, and small digital products from New Haven.">
+  <meta property="og:description" content="Film, streaming software, games, and digital products from New Haven.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://littlemarket.github.io/">
   <meta property="og:site_name" content="Little Market LLC">
+  <meta name="theme-color" content="#f7f5f0">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20260831-minimal">
+  <link rel="stylesheet" href="styles.css?v=20261227-locked">
   <title>Little Market</title>
 </head>
 <body>
-  <div class="page">
-    <header class="site-header">
-      <a class="wordmark" href="#top" aria-label="Little Market home">Little Market</a>
-      <nav aria-label="Primary navigation"><a href="#film">Film</a><a href="#software">Software</a><a href="#ahoy">Ahoy</a><a href="#contact">Contact</a></nav>
-    </header>
-    <main id="top">
-      <section class="intro" aria-labelledby="page-title">
-        <button class="peach-button" id="peach" type="button" aria-label="A little peach">
-          <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M23 9c-4.4-4.5-9.3-2.6-11.2.6 3.8-.2 6.5.9 8.1 3.3" fill="#789268"/><path d="M22 12c8.8-2.8 15 3.7 13.2 12.8C33.4 34.1 26.5 38 21.1 36.3 14.8 34.2 9.6 29.4 10 22.1c.4-7.6 5.8-11.4 12-10.1Z" fill="#edaa8c"/><path d="M22 13.5c-1.4 7.8-1.4 15.2-.2 21" fill="none" stroke="#d48770" stroke-width="1.25" stroke-linecap="round" opacity=".7"/><circle cx="18.2" cy="24.2" r="1" fill="#342d2a"/><circle cx="26.1" cy="24.2" r="1" fill="#342d2a"/><path d="M20.4 28c1 .9 2.1.9 3.1 0" fill="none" stroke="#342d2a" stroke-width="1" stroke-linecap="round"/></svg>
-          <span class="pet-label">A little peach</span>
+  <header class="global-nav" id="global-nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="Little Market home">
+        <svg class="brand-glyph" viewBox="0 0 44 44" aria-hidden="true">
+          <path d="M23 9c-4.4-4.5-9.3-2.6-11.2.6 3.8-.2 6.5.9 8.1 3.3" fill="#6f8b5e"/>
+          <path d="M22 12c8.8-2.8 15 3.7 13.2 12.8C33.4 34.1 26.5 38 21.1 36.3 14.8 34.2 9.6 29.4 10 22.1c.4-7.6 5.8-11.4 12-10.1Z" fill="#edaa8c"/>
+          <path d="M22 13.5c-1.4 7.8-1.4 15.2-.2 21" fill="none" stroke="#d48770" stroke-width="1.35" stroke-linecap="round" opacity=".7"/>
+        </svg>
+        <span>Little Market</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#film">Film</a>
+        <a href="#ahoy">Ahoy</a>
+        <a href="#fun-uncle">Fun Uncle</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="ribbon">
+    <p>An independent studio in New Haven, Connecticut. <a href="#contact">Say hi</a></p>
+  </div>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-content">
+        <button class="peach-badge" id="peach" type="button" aria-label="A little peach">
+          <svg viewBox="0 0 44 44" aria-hidden="true">
+            <path d="M23 9c-4.4-4.5-9.3-2.6-11.2.6 3.8-.2 6.5.9 8.1 3.3" fill="#789268"/>
+            <path d="M22 12c8.8-2.8 15 3.7 13.2 12.8C33.4 34.1 26.5 38 21.1 36.3 14.8 34.2 9.6 29.4 10 22.1c.4-7.6 5.8-11.4 12-10.1Z" fill="#edaa8c"/>
+            <path d="M22 13.5c-1.4 7.8-1.4 15.2-.2 21" fill="none" stroke="#d48770" stroke-width="1.25" stroke-linecap="round" opacity=".75"/>
+            <circle cx="18.2" cy="24.2" r="1" fill="#342d2a"/>
+            <circle cx="26.1" cy="24.2" r="1" fill="#342d2a"/>
+            <path d="M20.4 28c1 .9 2.1.9 3.1 0" fill="none" stroke="#342d2a" stroke-width="1" stroke-linecap="round"/>
+          </svg>
+          <span>A little peach</span>
         </button>
         <h1 id="page-title">Little Market</h1>
-        <p class="lede">An independent New Haven studio making films, software, and digital products.</p>
+        <p class="hero-subhead">Films, streaming software, and games.</p>
+        <div class="cta-row">
+          <a class="pill pill-primary" href="#ahoy">Explore Ahoy</a>
+          <a class="pill pill-secondary" href="#fun-uncle">Fun Uncle</a>
+        </div>
+      </div>
+    </section>
 
-      </section>
-      <section class="section primary-project" id="film" aria-labelledby="elm-city-motion">
-        <p class="eyebrow">Film</p><h2 id="elm-city-motion">Elm City Motion</h2><p>Film and video production in New Haven.</p><p class="detail">Commercial films, cinematography, branded content, documentary, music video, and short-form production.</p><p class="status">Launching</p>
-      </section>
-      <section class="section" id="software" aria-labelledby="software-title">
-        <p class="eyebrow">Software</p>
-        <h2 id="software-title"><a href="pathr.html">Pathr</a></h2>
-        <p>A personal map of where you&rsquo;ve driven.</p>
-        <p class="status">In development · <a href="https://play.google.com/apps/internaltest/4700890274068280879" target="_blank" rel="noopener noreferrer">Early tester ↗</a></p>
-      </section>
-      <section class="section elsewhere" id="ahoy" aria-labelledby="ahoy-title">
-        <p class="eyebrow">Independent media</p>
-        <h2 id="ahoy-title"><a href="https://app.ahoy.ooo/" target="_blank" rel="noopener noreferrer">Ahoy Indie Media ↗</a></h2>
-        <p>Independent media for artists and creators.</p>
-        <p class="studio-note">Platform and software developed by Little Market.</p>
-      </section>
-      <section class="section contact" id="contact" aria-labelledby="contact-title"><p class="eyebrow">Say hi</p><h2 id="contact-title"><a href="mailto:contact@littlemarket.org">contact@littlemarket.org</a></h2><p>For legal or business matters: <a href="mailto:legal@littlemarket.org">legal@littlemarket.org</a></p></section>
-      <section class="section history" aria-labelledby="history-title">
-        <p class="eyebrow">History</p>
-        <div class="founder">
-          <div class="portrait-placeholder" role="img" aria-label="Photo placeholder for Alex Gonzalez">AG</div>
-          <div>
-            <h2 id="history-title">Alex Gonzalez</h2>
-            <p>Founder and operator of Little Market, making films, software, and digital products in New Haven.</p>
+    <!-- Film Band: Elm City Motion -->
+    <section class="band band-dark" id="film" aria-labelledby="elm-city-motion">
+      <div class="band-inner">
+        <p class="eyebrow">Film</p>
+        <h2 id="elm-city-motion"><a href="https://elmcitymotion.com" target="_blank" rel="noopener noreferrer">Elm City Motion</a></h2>
+        <p class="band-subhead">Film and video production in New Haven.</p>
+        <p class="band-detail">Commercial films, cinematography, branded content, documentary, music video, and short-form production.</p>
+        <div class="cta-row">
+          <a class="pill pill-dark-primary" href="https://elmcitymotion.com" target="_blank" rel="noopener noreferrer">Visit elmcitymotion.com</a>
+          <a class="pill pill-dark-secondary" href="mailto:contact@littlemarket.org?subject=Elm%20City%20Motion">Inquire</a>
+        </div>
+
+        <div class="cinema-stage">
+          <div class="preview-window preview-window-dark">
+            <div class="preview-chrome">
+              <div class="chrome-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <a class="chrome-url" href="https://elmcitymotion.com" target="_blank" rel="noopener noreferrer">elmcitymotion.com</a>
+              <a class="chrome-open" href="https://elmcitymotion.com" target="_blank" rel="noopener noreferrer" aria-label="Open elmcitymotion.com in a new tab">Open ↗</a>
+            </div>
+            <div class="preview-viewport preview-locked">
+              <iframe
+                src="https://elmcitymotion.com"
+                title="Live preview of Elm City Motion header"
+                loading="lazy"
+                scrolling="no"
+                tabindex="-1"
+                referrerpolicy="no-referrer-when-downgrade"
+                allow="autoplay; fullscreen; picture-in-picture"
+              ></iframe>
+              <a
+                class="preview-overlay-link"
+                href="https://elmcitymotion.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open Elm City Motion"
+              ></a>
+            </div>
           </div>
         </div>
-      </section>
-    </main>
-    <footer><div>Little Market LLC<br>New Haven, Connecticut</div><div><a href="privacy.html">Privacy</a><br>© <span id="current-year">2026</span></div></footer>
-  </div>
-  <script src="script.js?v=20260831-minimal"></script>
+      </div>
+    </section>
+
+    <!-- Featured Streamer Band: Ahoy Indie Media -->
+    <section class="band band-light" id="ahoy" aria-labelledby="ahoy-title">
+      <div class="band-inner">
+        <p class="eyebrow">Streaming · Independent media</p>
+        <h2 id="ahoy-title"><a href="https://app.ahoy.ooo/" target="_blank" rel="noopener noreferrer">Ahoy Indie Media</a></h2>
+        <p class="band-subhead">An independent streamer for artists and creators.</p>
+        <p class="band-detail">Platform and streaming software developed by Little Market — built for independent film, music, and creator-led programming.</p>
+        <div class="cta-row">
+          <a class="pill pill-primary" href="https://app.ahoy.ooo/" target="_blank" rel="noopener noreferrer">Open Ahoy</a>
+          <a class="pill pill-secondary" href="mailto:contact@littlemarket.org?subject=Ahoy%20Indie%20Media">Partner with us</a>
+        </div>
+
+        <div class="streamer-stage">
+          <div class="preview-window preview-window-light">
+            <div class="preview-chrome">
+              <div class="chrome-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <a class="chrome-url" href="https://app.ahoy.ooo/" target="_blank" rel="noopener noreferrer">app.ahoy.ooo</a>
+              <a class="chrome-open" href="https://app.ahoy.ooo/" target="_blank" rel="noopener noreferrer" aria-label="Open Ahoy Indie Media in a new tab">Open ↗</a>
+            </div>
+            <div class="preview-viewport preview-locked ahoy-tv-preview">
+              <div class="ahoy-tv-ui" aria-hidden="true">
+                <div class="ahoy-tv-header">
+                  <span class="ahoy-tv-mark">AHOY</span>
+                  <div class="ahoy-tv-nav">
+                    <span class="is-active">TV</span>
+                    <span>Film</span>
+                    <span>Music</span>
+                    <span>Live</span>
+                  </div>
+                  <span class="ahoy-tv-live"><span class="streamer-dot"></span>ON AIR</span>
+                </div>
+                <div class="ahoy-tv-stage">
+                  <div class="ahoy-tv-play">
+                    <svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor"/></svg>
+                  </div>
+                  <p class="ahoy-tv-title">Independent TV for artists &amp; creators</p>
+                  <p class="ahoy-tv-sub">Watch live channels, films, and creator programming on Ahoy.</p>
+                </div>
+                <div class="ahoy-tv-bar">
+                  <div class="streamer-scrubber"><div class="streamer-progress"></div></div>
+                  <div class="ahoy-tv-meta"><span>app.ahoy.ooo</span><span>Tap to open Ahoy TV ↗</span></div>
+                </div>
+              </div>
+              <a
+                class="preview-overlay-link"
+                href="https://app.ahoy.ooo/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open Ahoy Indie Media TV"
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Game Band: Fun Uncle (UE5) -->
+    <section class="band band-dark band-game" id="fun-uncle" aria-labelledby="fun-uncle-title">
+      <div class="band-inner">
+        <p class="eyebrow">Game · Unreal Engine 5</p>
+        <h2 id="fun-uncle-title">Fun Uncle</h2>
+        <p class="band-subhead">An upcoming game built on Unreal Engine 5.</p>
+        <p class="band-detail">Early character look and world prototyping underway at Little Market.</p>
+        <div class="cta-row">
+          <span class="status-pill">In development</span>
+          <a class="pill pill-dark-secondary" href="mailto:contact@littlemarket.org?subject=Fun%20Uncle">Follow progress</a>
+        </div>
+
+        <figure class="game-stage">
+          <div class="character-card">
+            <img src="assets/fun-uncle.jpg" alt="Early 3D character render for Fun Uncle, built in Unreal Engine 5" loading="lazy">
+            <div class="character-vignette" aria-hidden="true"></div>
+          </div>
+          <figcaption class="character-caption">Character study · Unreal Engine 5</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Contact Band -->
+    <section class="band band-contact" id="contact" aria-labelledby="contact-title">
+      <div class="band-inner">
+        <p class="eyebrow">Say hi</p>
+        <h2 id="contact-title">Get in touch.</h2>
+        <p class="band-subhead">For projects, collaborations, or a quick note.</p>
+        <div class="cta-row">
+          <a class="pill pill-primary" href="mailto:contact@littlemarket.org">contact@littlemarket.org</a>
+        </div>
+        <p class="band-detail legal-line">Legal or business matters: <a href="mailto:legal@littlemarket.org">legal@littlemarket.org</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-story">
+        <div class="portrait-ring" role="img" aria-label="Photo placeholder for Alex Gonzalez">AG</div>
+        <div>
+          <p class="story-name">Alex Gonzalez</p>
+          <p class="story-copy">Founder and operator of Little Market, making films, streaming software, and games in New Haven.</p>
+        </div>
+      </div>
+
+      <div class="footer-bar">
+        <p>Copyright &copy; <span id="current-year">2026</span> Little Market LLC. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="https://elmcitymotion.com" target="_blank" rel="noopener noreferrer">Elm City Motion</a>
+          <a href="https://app.ahoy.ooo/" target="_blank" rel="noopener noreferrer">Ahoy</a>
+          <a href="#fun-uncle">Fun Uncle</a>
+          <a href="privacy.html">Privacy</a>
+        </div>
+        <p>New Haven, Connecticut</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=20261226-fununcle"></script>
 </body>
 </html>
